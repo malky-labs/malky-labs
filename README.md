@@ -21,7 +21,7 @@
 ---
 
 ### 📫 Contact Me
-- 📧 Email: `mahmoud_elmalky@hotmail.com`
+- 📧 Email: `contact@malkylab.site`
 - 🌐 Portfolio: [https://malky.online](https://malky.online)
 - 🐙 GitHub: [@malky-labs](https://github.com/malky-labs)
 
